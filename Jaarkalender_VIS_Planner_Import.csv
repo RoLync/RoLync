@@ -1,0 +1,31 @@
+Task Name,Start Date,Due Date,Assigned To,Priority,Category,Description,Notes
+IHP 20xx - Beschrijvend - Start,2024-01-15,2024-01-15,Trekker VIS,High,IHP,Start IHP beschrijvend document,Jaarlijks terugkerend
+IHP 20xx - Beschrijvend - Concept,2024-02-15,2024-02-15,Trekker VIS,High,IHP,Concept gereed van IHP beschrijvend,Tussenmijlpaal
+IHP 20xx - Beschrijvend - Definitief,2024-03-15,2024-03-15,Trekker VIS,High,IHP,Definitief gereed IHP beschrijvend,Eindstatus
+IHP 20xx - Projectenlijst - Start,2024-01-15,2024-01-15,Trekker VIS,High,IHP,Start IHP projectenlijst,Jaarlijks terugkerend
+IHP 20xx - Projectenlijst - Concept,2024-02-15,2024-02-15,Trekker VIS,High,IHP,Concept gereed IHP projectenlijst,Tussenmijlpaal
+IHP 20xx - Projectenlijst - Definitief,2024-03-15,2024-03-15,Trekker VIS,High,IHP,Definitief gereed IHP projectenlijst,Eindstatus
+UP 20xx - Start,2024-01-20,2024-01-20,Trekker VIS,High,UP,Start Uitvoeringsprogramma,Jaarlijks terugkerend
+UP 20xx - Concept,2024-02-20,2024-02-20,Trekker VIS,High,UP,Concept gereed UP,Tussenmijlpaal
+UP 20xx - Definitief,2024-03-31,2024-03-31,Trekker VIS,High,UP,Definitief gereed UP,Eindstatus
+Inkoop Kalender - Q1 Update,2024-03-01,2024-03-31,Trekker VIS,High,Inkoop,Update inkoopopdrachten Q1,Kwartaal terugkerend
+Inkoop Kalender - Q2 Update,2024-06-01,2024-06-30,Trekker VIS,High,Inkoop,Update inkoopopdrachten Q2,Kwartaal terugkerend
+Inkoop Kalender - Q3 Update,2024-09-01,2024-09-30,Trekker VIS,High,Inkoop,Update inkoopopdrachten Q3,Kwartaal terugkerend
+Inkoop Kalender - Q4 Update,2024-12-01,2024-12-31,Trekker VIS,High,Inkoop,Update inkoopopdrachten Q4,Kwartaal terugkerend
+Afsluiting Jaarrekening,2024-05-31,2024-05-31,Trekker VIS,High,Financieel,Afsluiting jaarrekening,Jaarlijks terugkerend
+Beleidstekst - Voorbereiding,2024-04-01,2024-04-30,Trekker VIS,Medium,Beleid,Beleidstekst voorbereiding,Jaarlijks terugkerend
+Beleidstekst - Afronding,2024-05-15,2024-05-31,Trekker VIS,Medium,Beleid,Beleidstekst afronding,Jaarlijks terugkerend
+Voorjaarsnota - Concept,2024-04-15,2024-04-30,Trekker VIS,Medium,Beleid,Voorjaarsnota concept,Jaarlijks terugkerend
+Voorjaarsnota - Definitief,2024-05-15,2024-05-31,Trekker VIS,Medium,Beleid,Voorjaarsnota definitief,Jaarlijks terugkerend
+Uitnutting Budget - Overleg Assetbeheerders,2024-05-01,2024-05-31,Trekker VIS,Medium,Financieel,Budget overleg met assetbeheerders,Jaarlijks terugkerend
+Contracten - Review en Monitoring,2024-01-01,2024-12-31,Trekker VIS,Medium,Contracten,(Af)lopende contracten review,Doorlopend
+Indexatie Momenten - Planning,2024-07-01,2024-07-31,Trekker VIS,Medium,Financieel,Indexatie momenten bepalen,Jaarlijks terugkerend
+Aanbestedingen - Opstarten,2024-10-01,2024-10-31,Trekker VIS,High,Inkoop,Opstarten van aanbestedingen,Jaarlijks terugkerend
+Transitiemomenten - Identificatie,2024-11-01,2024-11-30,Trekker VIS,Medium,Planning,Identificeer belangrijke transitiemomenten,Jaarlijks terugkerend
+Intranet Asset VIS - Update,2024-12-01,2024-12-15,Trekker VIS,Low,ICT,Update intranet asset VIS,Jaarlijks terugkerend
+AMP - Update,2024-08-01,2024-08-31,Trekker VIS,Medium,Planning,Asset Management Plan update,Jaarlijks terugkerend
+Normkosten - Update,2024-09-15,2024-09-30,Trekker VIS,Medium,Financieel,Update Normkosten,Jaarlijks terugkerend
+Jaarkalender Q1 - Aanpassing en Detail,2024-01-01,2024-01-31,Trekker VIS,High,Planning,Jaarkalender aanpassen en Q1 in detail invullen,Kwartaal terugkerend
+Jaarkalender Q2 - Aanpassing en Detail,2024-04-01,2024-04-15,Trekker VIS,High,Planning,Jaarkalender aanpassen en Q2 in detail invullen,Kwartaal terugkerend
+Jaarkalender Q3 - Aanpassing en Detail,2024-07-01,2024-07-15,Trekker VIS,High,Planning,Jaarkalender aanpassen en Q3 in detail invullen,Kwartaal terugkerend
+Jaarkalender Q4 - Aanpassing en Detail,2024-10-01,2024-10-15,Trekker VIS,High,Planning,Jaarkalender aanpassen en Q4 in detail invullen,Kwartaal terugkerend
